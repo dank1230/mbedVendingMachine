@@ -45,9 +45,7 @@ A vending machine controller that uses MBED.
 
 **Config Menu Summary**
 
-[comment]: <> (Had to add nbsp characters to get the column with for the option column to look nice.)
-
-|Option &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |Input|Example Input| Output| Example Output|
+|Option|Input|Example Input| Output| Example Output|
 |:---|:---|:---|:---|:---|
 |Get Total Money|N/A|N/A|Total money in machine|Money:<br>$5.00|
 |Rst Total Money|N/A|N/A|$0.00 upon successful money reset|Money:<br>$0.00|
